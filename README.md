@@ -41,10 +41,5 @@ I'm a software developer from Düsseldorf with a focus on Java. Under **Enox Stu
   <a href="https://github.com/emioo0/CombatSystem"><img src="https://github-readme-stats.vercel.app/api/pin/?username=emioo0&repo=CombatSystem&theme=tokyonight&hide_border=true" alt="CombatSystem" /></a>
 </p>
 
-| Project | Highlights |
-|---|---|
-| **[Duels](https://github.com/emioo0/Duels)** | Ranked Elo per kit, async database layer, one jar for Paper 1.20.4 to 26.x, English and German |
-| **[Guardian](https://github.com/emioo0/Guardian)** | Report workflow with GUI, staff notifications, cooldowns and history |
-| **[CombatSystem](https://github.com/emioo0/CombatSystem)** | Damage-based combat timer, combat-log punishment, PvP switch |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="" />
