@@ -7,6 +7,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Founder-NERLIX%20Studio-7447d4?style=for-the-badge" alt="Founder of NERLIX Studio" />
   <img src="https://img.shields.io/badge/D%C3%BCsseldorf-Germany-36bcf7?style=for-the-badge" alt="Düsseldorf, Germany" />
+  <a href="https://modrinth.com/user/NerlixStudio"><img src="https://img.shields.io/badge/Modrinth-NerlixStudio-1bd96a?style=for-the-badge&amp;logo=modrinth&amp;logoColor=white" alt="NERLIX Studio on Modrinth" /></a>
+  <a href="https://www.youtube.com/@nerlixstudio"><img src="https://img.shields.io/badge/YouTube-NERLIX%20Studio-cc252d?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="NERLIX Studio on YouTube" /></a>
+  <a href="https://www.instagram.com/nerlixstudio/"><img src="https://img.shields.io/badge/Instagram-NERLIX%20Studio-9a3c95?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="NERLIX Studio on Instagram" /></a>
 </p>
 
 ---
