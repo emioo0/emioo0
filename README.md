@@ -1,12 +1,11 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Emilio&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20Founder%20of%20Enox%20Studio&descSize=18&descAlignY=56" width="100%" alt="Emilio" />
+<img src="./assets/nerlix-studio-banner.png" width="100%" alt="NERLIX Studio — Websites, Minecraft plugins and software" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Software+developer+from+D%C3%BCsseldorf;Java+%C2%B7+backend+%C2%B7+databases;Custom+software+for+clients+at+Enox+Studio;Minecraft+plugins+used+on+live+servers" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=Software+developer+from+D%C3%BCsseldorf;Java+%C2%B7+backend+%C2%B7+databases;Custom+software+for+clients+at+NERLIX+Studio;Minecraft+plugins+used+on+live+servers" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <a href="https://enox-studio.de"><img src="https://img.shields.io/badge/Enox_Studio-enox--studio.de-2c5364?style=for-the-badge" alt="Enox Studio" /></a>
-  <a href="https://modrinth.com/user/EnoxStudio"><img src="https://img.shields.io/badge/Modrinth-EnoxStudio-1bd96a?style=for-the-badge&logo=modrinth&logoColor=white" alt="Modrinth" /></a>
+  <img src="https://img.shields.io/badge/Founder-NERLIX%20Studio-7447d4?style=for-the-badge" alt="Founder of NERLIX Studio" />
   <img src="https://img.shields.io/badge/D%C3%BCsseldorf-Germany-36bcf7?style=for-the-badge" alt="Düsseldorf, Germany" />
 </p>
 
@@ -14,12 +13,12 @@
 
 ### About me
 
-I'm a software developer from Düsseldorf with a focus on Java. Under **Enox Studio** I build custom software for clients: backend services, tools and automation, and plugins for Minecraft networks.
+I'm a software developer from Düsseldorf with a focus on Java. Under **NERLIX Studio** I build custom software for clients: websites, backend services, automation tools and plugins for Minecraft servers.
 
 - 🔧 I like software that is fast, easy to configure and easy to maintain
 - 🗄️ Most of my projects talk to a database (MySQL, MariaDB, SQLite)
 - 🌱 Next up: Spring Boot and REST APIs
-- 📫 Got a project in mind? Reach out through [enox-studio.de](https://enox-studio.de) (launching 2027)
+- 📫 Studio website launches in 2027.
 
 ### Tech stack
 
@@ -42,4 +41,4 @@ I'm a software developer from Düsseldorf with a focus on Java. Under **Enox Stu
 </p>
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:27234a,100:0b1020&height=110&section=footer" width="100%" alt="" />
